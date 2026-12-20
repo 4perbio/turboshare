@@ -59,3 +59,9 @@ flutter run -d windows     # or -d linux, or an Android device
 ```
 
 See [AGENTS.md](AGENTS.md) for the rules and gotchas.
+
+## License and credits
+
+TurboShare is open source under the [MIT License](LICENSE), © 2026 [4perbio](https://github.com/4perbio).
+
+You're free to use, modify and redistribute it, including in commercial projects. The one condition is that you **keep the copyright notice and license text** in any copy or fork. If you build on TurboShare, a link back to this repository is appreciated.

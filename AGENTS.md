@@ -47,6 +47,10 @@ Run all of them before you say a change is done. CI (`.github/workflows/ci.yml`)
 
 Push a tag `vX.Y.Z` (and keep `version:` in `pubspec.yaml` in step). `.github/workflows/release.yml` builds and attaches `TurboShare-windows-x64.zip` (with the MSVC runtime DLLs), `TurboShare-linux-x64.tar.gz`, `TurboShare-android.apk` and `SHA256SUMS.txt`. INSTALL.md depends on these exact asset names.
 
+## License
+
+MIT, © 4perbio. Keep `LICENSE` and the credit line in `README.md` intact, and never remove or reword the copyright notice. New third-party code must be MIT-compatible.
+
 ## Roadmap
 
 - Collaborative mode: several devices sharing one session, and receiver-to-sender sharing.

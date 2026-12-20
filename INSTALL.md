@@ -19,7 +19,7 @@ The **sender** (the phone or PC that scans the code) needs nothing installed, on
 Release assets live at `https://github.com/4perbio/turboshare/releases/latest`:
 `TurboShare-windows-x64.zip`, `TurboShare-linux-x64.tar.gz`, `TurboShare-android.apk`, `SHA256SUMS.txt`.
 
-> If the repository is private, the plain download URLs return 404. In that case use `gh release download` (shown in each section) with a GitHub account that has access.
+> The repository is public, so the plain download URLs work without signing in. `gh release download` works too, if the GitHub CLI is installed.
 
 ---
 
