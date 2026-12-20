@@ -54,7 +54,7 @@ jobs:
             Copy-Item "$env:WINDIR\System32\$dll" $rel
           }
           Compress-Archive -Path "$rel\*" -DestinationPath TurboShare-windows-x64.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: windows
           path: TurboShare-windows-x64.zip
@@ -76,7 +76,7 @@ jobs:
           cache: true
       - run: flutter build linux --release
       - run: tar -czf TurboShare-linux-x64.tar.gz -C build/linux/x64/release/bundle .
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: linux
           path: TurboShare-linux-x64.tar.gz
@@ -99,7 +99,7 @@ jobs:
           cache: true
       - run: flutter build apk --release
       - run: cp build/app/outputs/flutter-apk/app-release.apk TurboShare-android.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: android
           path: TurboShare-android.apk
