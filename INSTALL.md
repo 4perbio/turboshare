@@ -160,7 +160,7 @@ Open **TurboShare**. Received files go to `Download/TurboShare`. The phone must 
 | | Windows | Linux | Android |
 | --- | --- | --- | --- |
 | Flutter | 3.50+ stable | 3.50+ stable | 3.50+ stable |
-| Extra | Visual Studio 2022 (Build Tools OK) with **Desktop development with C++**; **Developer Mode on** 🧑 HUMAN | `clang cmake ninja-build pkg-config libgtk-3-dev` | Android SDK (Android Studio), JDK 17+ |
+| Extra | Visual Studio 2022 (Build Tools OK) with **Desktop development with C++**; **Developer Mode on** 🧑 HUMAN | `clang cmake ninja-build pkg-config libgtk-3-dev` | Android SDK (Android Studio), JDK 21+ (Android Studio's bundled JBR works) |
 
 **1. Get Flutter if it's missing**
 ```bash
